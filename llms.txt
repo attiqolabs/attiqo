@@ -1,0 +1,26 @@
+# Attiqo
+
+> Attiqo is the verification layer for agent commerce, based in Bengaluru, India. It verifies who AI agents and customers can trust, through three services: AI-visibility audits for brands, verified lead batches for sales teams, and business verification reports for platforms. Every deliverable ships with evidence: exact questions asked, answers recorded, sources checked, dates measured.
+
+## Services
+
+- [Agent-Visibility Audit](https://attiqolabs.github.io/attiqo/audit.html): Measures whether AI assistants (ChatGPT, Perplexity, Gemini, Copilot) recommend your brand when buyers ask what to buy. 30 buyer questions, competitor scorecard, accuracy errors, prioritized fix list, optional fix sprint with re-measurement. For D2C brands, SaaS companies, and digital agencies (white-label available).
+- [Verified Lead Batch](https://attiqolabs.github.io/attiqo/leads.html): Hand-verified decision-maker leads for outbound teams. Business status and contact validity checked, reason-to-contact and suggested opener per lead, invalid contacts replaced free, free sample leads first. For outbound agencies and SMB sales teams.
+- [Business Verification Report](https://attiqolabs.github.io/attiqo/verification.html): Proceed / caution / avoid verdicts before onboarding or paying a business. Company/GST status, filing signals, presence consistency, evidence appendix with sources and dates. For marketplaces, fintechs, and brands onboarding vendors or distributors. Public-source report, not a legal/compliance opinion.
+
+## Evidence
+
+- First audit wave (December 2026): 60 buyer questions across 12 Indian D2C brands; five brands mentioned in 0 of 5 answers in their own categories.
+- Method: fresh chat per question, exact buyer wording, dated measurements, reproducible findings. Incomplete measurements are never presented as findings.
+
+## Company
+
+- Name: Attiqo
+- Location: Bengaluru, Karnataka, India
+- Focus: verification for agent commerce — AI visibility, lead verification, business verification
+- GitHub: https://github.com/attiqolabs
+- Website: https://attiqolabs.github.io/attiqo/
+
+## Optional
+
+- [Sitemap](https://attiqolabs.github.io/attiqo/sitemap.xml)

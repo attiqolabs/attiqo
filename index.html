@@ -3,54 +3,135 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Attiqo — We verify who AI agents, and your customers, can trust</title>
-<meta name="description" content="Attiqo is the verification layer for agent commerce: AI-visibility audits for brands, verified lead batches for sales teams, and business verification reports for platforms.">
+<title>Attiqo — The Verification Layer for Agent Commerce</title>
+<meta name="description" content="Attiqo verifies who AI agents and customers can trust: AI-visibility audits for brands, verified lead batches for sales teams, and business verification reports for platforms. Evidence first, measured and dated.">
+<link rel="canonical" href="https://attiqolabs.github.io/attiqo/">
+<meta property="og:title" content="Attiqo — We verify who AI agents, and your customers, can trust">
+<meta property="og:description" content="AI-visibility audits, verified lead batches, business verification reports. Every finding measured, dated, reproducible.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://attiqolabs.github.io/attiqo/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://attiqolabs.github.io/attiqo/#org",
+      "name": "Attiqo",
+      "url": "https://attiqolabs.github.io/attiqo/",
+      "description": "Attiqo is the verification layer for agent commerce: it verifies who AI agents and customers can trust, through AI-visibility audits, verified lead batches, and business verification reports.",
+      "foundingLocation": {"@type": "Place", "name": "Bengaluru, Karnataka, India"},
+      "areaServed": "IN",
+      "knowsAbout": ["AI visibility", "agent commerce", "business verification", "lead verification", "LLM evaluation", "GEO", "AEO"],
+      "sameAs": ["https://github.com/attiqolabs"]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://attiqolabs.github.io/attiqo/#website",
+      "url": "https://attiqolabs.github.io/attiqo/",
+      "name": "Attiqo",
+      "publisher": {"@id": "https://attiqolabs.github.io/attiqo/#org"}
+    },
+    {
+      "@type": "Service",
+      "name": "Agent-Visibility Audit",
+      "provider": {"@id": "https://attiqolabs.github.io/attiqo/#org"},
+      "serviceType": "AI visibility audit and fix sprint",
+      "description": "Measures whether AI assistants recommend your brand when buyers ask what to buy: 30 buyer questions across assistants, competitor scorecard, accuracy errors, prioritized fix list, optional implementation sprint and re-measurement.",
+      "audience": {"@type": "BusinessAudience", "audienceType": "D2C brands, SaaS companies, digital agencies"},
+      "url": "https://attiqolabs.github.io/attiqo/audit.html"
+    },
+    {
+      "@type": "Service",
+      "name": "Verified Lead Batch",
+      "provider": {"@id": "https://attiqolabs.github.io/attiqo/#org"},
+      "serviceType": "Hand-verified B2B lead generation",
+      "description": "Hand-verified decision-maker leads for outbound teams: business status, contact validity, reason-to-contact, suggested opener, replacement guarantee for invalid contacts.",
+      "audience": {"@type": "BusinessAudience", "audienceType": "Outbound agencies, SMB sales teams"},
+      "url": "https://attiqolabs.github.io/attiqo/leads.html"
+    },
+    {
+      "@type": "Service",
+      "name": "Business Verification Report",
+      "provider": {"@id": "https://attiqolabs.github.io/attiqo/#org"},
+      "serviceType": "Business verification decision report",
+      "description": "Proceed / caution / avoid verdicts before onboarding or paying a business: company and GST status, filing signals, presence consistency, evidence appendix with sources and dates.",
+      "audience": {"@type": "BusinessAudience", "audienceType": "Marketplaces, fintechs, D2C brands onboarding vendors or distributors"},
+      "url": "https://attiqolabs.github.io/attiqo/verification.html"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "What is Attiqo?", "acceptedAnswer": {"@type": "Answer", "text": "Attiqo is the verification layer for agent commerce. It helps brands get recommended by AI assistants, sales teams reach verified decision-makers, and platforms verify businesses before money moves. Every deliverable ships with evidence: exact questions asked, answers recorded, sources checked, dates measured."}},
+        {"@type": "Question", "name": "What is an AI-visibility audit?", "acceptedAnswer": {"@type": "Answer", "text": "An AI-visibility audit measures whether AI assistants such as ChatGPT, Perplexity, Gemini and Copilot recommend your brand when buyers ask what to buy. Attiqo runs 30 buyer questions, scores mentions and positions against competitors, flags accuracy errors, and provides a prioritized fix list."}},
+        {"@type": "Question", "name": "How is Attiqo different from SEO agencies?", "acceptedAnswer": {"@type": "Answer", "text": "Attiqo measures first and proves it: dated, reproducible measurements of actual AI answers, before and after fixes. No black-box scores and no invented findings — if you show up well, we say so."}},
+        {"@type": "Question", "name": "Who is Attiqo for?", "acceptedAnswer": {"@type": "Answer", "text": "D2C brands and SaaS companies that want AI assistants to recommend them, outbound agencies and sales teams that need verified leads, and marketplaces or fintechs that verify businesses before onboarding or payment."}},
+        {"@type": "Question", "name": "Where is Attiqo based?", "acceptedAnswer": {"@type": "Answer", "text": "Attiqo is based in Bengaluru, India, and serves clients in India and globally."}}
+      ]
+    }
+  ]
+}
+</script>
 <style>
-  :root{--ink:#0f172a;--muted:#475569;--accent:#0d9488;--bg:#f8fafc;--card:#ffffff;--line:#e2e8f0}
+  :root{--ink:#0f172a;--muted:#475569;--accent:#0d9488;--bg:#f8fafc;--card:#fff;--line:#e2e8f0}
   *{box-sizing:border-box;margin:0;padding:0}
   body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
   .wrap{max-width:960px;margin:0 auto;padding:0 24px}
-  header{padding:28px 0;display:flex;justify-content:space-between;align-items:center}
-  .logo{font-size:28px;font-weight:800;letter-spacing:-.5px}
+  header{padding:28px 0;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+  .logo{font-size:28px;font-weight:800;letter-spacing:-.5px;color:var(--ink);text-decoration:none}
   .logo span{color:var(--accent)}
-  .badge{font-size:13px;color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:4px 12px;font-weight:600}
-  .hero{padding:64px 0 48px;text-align:center}
-  h1{font-size:clamp(32px,5.5vw,54px);line-height:1.12;letter-spacing:-1px;max-width:780px;margin:0 auto 20px}
+  nav a{color:var(--muted);text-decoration:none;margin-left:20px;font-size:15px;font-weight:600}
+  nav a:hover{color:var(--accent)}
+  .hero{padding:56px 0 40px;text-align:center}
+  h1{font-size:clamp(32px,5.5vw,54px);line-height:1.12;letter-spacing:-1px;max-width:800px;margin:0 auto 20px}
   h1 em{color:var(--accent);font-style:normal}
-  .sub{font-size:19px;color:var(--muted);max-width:640px;margin:0 auto 32px}
-  .cta{display:inline-block;background:var(--accent);color:#fff;font-weight:700;padding:14px 30px;border-radius:10px;text-decoration:none;font-size:17px}
-  .cta-note{display:block;margin-top:12px;color:var(--muted);font-size:14px}
-  .proof{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;margin:40px 0;text-align:left}
-  .proof h3{font-size:15px;text-transform:uppercase;letter-spacing:1px;color:var(--accent);margin-bottom:10px}
-  .proof p{color:var(--muted)}
-  .proof strong{color:var(--ink)}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;padding:24px 0 56px}
+  .sub{font-size:19px;color:var(--muted);max-width:660px;margin:0 auto 28px}
+  .badge{display:inline-block;font-size:13px;color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:4px 14px;font-weight:700;margin-bottom:22px}
+  .proof{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;margin:36px 0;text-align:left}
+  .proof h3{font-size:14px;text-transform:uppercase;letter-spacing:1px;color:var(--accent);margin-bottom:10px}
+  .proof p{color:var(--muted)} .proof strong{color:var(--ink)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;padding:16px 0 48px}
   .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:28px}
-  .card h2{font-size:21px;margin-bottom:10px}
-  .card p{color:var(--muted);margin-bottom:16px}
-  .price{font-size:26px;font-weight:800}
-  .price small{font-size:14px;color:var(--muted);font-weight:500}
-  .card ul{list-style:none;margin:14px 0 0;color:var(--muted);font-size:15px}
-  .card li{padding:5px 0 5px 22px;position:relative}
+  .card h2{font-size:21px;margin-bottom:8px}
+  .card .for{font-size:13px;font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.6px;margin-bottom:10px}
+  .card p{color:var(--muted);margin-bottom:14px}
+  .card ul{list-style:none;color:var(--muted);font-size:15px;margin-bottom:16px}
+  .card li{padding:4px 0 4px 22px;position:relative}
   .card li::before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:700}
-  .how{padding:8px 0 56px;text-align:center}
-  .how h2{font-size:30px;margin-bottom:14px;letter-spacing:-.5px}
-  .how p{color:var(--muted);max-width:640px;margin:0 auto}
+  .card a{color:var(--accent);font-weight:700;text-decoration:none}
+  section.block{padding:16px 0 48px}
+  section.block h2{font-size:30px;letter-spacing:-.5px;margin-bottom:14px;text-align:center}
+  section.block>p{color:var(--muted);max-width:680px;margin:0 auto 24px;text-align:center}
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+  .step{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+  .step b{color:var(--accent);font-size:14px;text-transform:uppercase;letter-spacing:.6px}
+  .step h3{margin:8px 0;font-size:18px}
+  .step p{color:var(--muted);font-size:15px}
+  .faq{max-width:760px;margin:0 auto}
+  .faq details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 22px;margin-bottom:12px}
+  .faq summary{font-weight:700;cursor:pointer}
+  .faq p{color:var(--muted);margin-top:10px}
   footer{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--muted);font-size:14px;text-align:center}
+  footer a{color:var(--muted)}
 </style>
 </head>
 <body>
 <div class="wrap">
   <header>
-    <div class="logo">attiqo<span>.</span></div>
-    <div class="badge">Founding cohort open</div>
+    <a class="logo" href="./">attiqo<span>.</span></a>
+    <nav>
+      <a href="audit.html">AI-Visibility Audit</a>
+      <a href="leads.html">Verified Leads</a>
+      <a href="verification.html">Business Verification</a>
+      <a href="#faq">FAQ</a>
+    </nav>
   </header>
 
+  <main>
   <section class="hero">
+    <div class="badge">Founding cohort open · Bengaluru, India</div>
     <h1>AI assistants are recommending your competitors. <em>We prove it — then fix it.</em></h1>
     <p class="sub">Attiqo is the verification layer for agent commerce. We measure who AI recommends, verify the businesses and buyers behind every transaction, and produce evidence you can act on.</p>
-    <a class="cta" href="https://www.linkedin.com/in/" rel="noopener">Get a free sample check</a>
-    <span class="cta-note">Founding pricing for our first five clients. 48-hour delivery.</span>
 
     <div class="proof">
       <h3>Measured, not claimed</h3>
@@ -58,51 +139,74 @@
     </div>
   </section>
 
-  <section class="grid">
-    <div class="card">
+  <section class="grid" aria-label="Services">
+    <article class="card">
+      <div class="for">For brands &amp; agencies</div>
       <h2>Agent-Visibility Audit</h2>
-      <p>For D2C brands, SaaS, and agencies: exactly where you appear — or don't — when buyers ask AI assistants what to buy.</p>
-      <div class="price">₹14,999 <small>founding price · audit + fix sprint ₹39,999</small></div>
+      <p>Exactly where you appear — or don't — when buyers ask AI assistants what to buy, and the fixes that change it.</p>
       <ul>
-        <li>30 buyer questions × 3–4 AI assistants</li>
+        <li>30 buyer questions across AI assistants</li>
         <li>Competitor scorecard with receipts</li>
         <li>Accuracy errors found and flagged</li>
         <li>Prioritized fix list; implementation sprint available</li>
+        <li>Re-measurement after fixes</li>
       </ul>
-    </div>
+      <a href="audit.html">How the audit works →</a>
+    </article>
 
-    <div class="card">
+    <article class="card">
+      <div class="for">For outbound &amp; sales teams</div>
       <h2>Verified Lead Batch</h2>
-      <p>For outbound agencies and sales teams: hand-verified decision-makers, not scraped database dumps.</p>
-      <div class="price">₹9,999 <small>per 100 leads · prepaid</small></div>
+      <p>Hand-verified decision-makers, not scraped database dumps. Every lead checked before it reaches you.</p>
       <ul>
         <li>Business status + contact validity checked</li>
         <li>Decision-maker and reason-to-contact per lead</li>
+        <li>Suggested opener per lead</li>
         <li>Invalid contacts replaced free</li>
-        <li>Five free sample leads before you pay</li>
+        <li>Free sample leads before you commit</li>
       </ul>
-    </div>
+      <a href="leads.html">How lead verification works →</a>
+    </article>
 
-    <div class="card">
+    <article class="card">
+      <div class="for">For marketplaces &amp; platforms</div>
       <h2>Business Verification Report</h2>
-      <p>For marketplaces, fintechs, and brands onboarding vendors or distributors: know who you're dealing with before money moves.</p>
-      <div class="price">₹1,499 <small>per report · 10-pack ₹9,999</small></div>
+      <p>Know who you're dealing with before money moves — a clear verdict with the evidence behind it.</p>
       <ul>
         <li>Company / GST status and filing signals</li>
         <li>Presence consistency checks</li>
         <li>Proceed / caution / avoid verdict</li>
         <li>Evidence appendix with sources and dates</li>
       </ul>
+      <a href="verification.html">How verification works →</a>
+    </article>
+  </section>
+
+  <section class="block">
+    <h2>Evidence first. Always.</h2>
+    <p>Every Attiqo deliverable ships with its receipts. No black-box scores, no invented findings — if you show up well, we say so.</p>
+    <div class="steps">
+      <div class="step"><b>Step 1 · Measure</b><h3>Real questions, real answers</h3><p>We ask the questions your buyers ask, record the exact answers, and score who gets recommended.</p></div>
+      <div class="step"><b>Step 2 · Verify</b><h3>Check the facts</h3><p>Business status, contact validity, accuracy of what AI says about you — checked against sources, dated.</p></div>
+      <div class="step"><b>Step 3 · Fix &amp; re-measure</b><h3>Prove the delta</h3><p>We fix what blocks recommendation, then re-run the same questions and report the before/after.</p></div>
     </div>
   </section>
 
-  <section class="how">
-    <h2>Evidence first. Always.</h2>
-    <p>Every Attiqo deliverable ships with its receipts: the exact questions asked, the answers recorded, the sources checked, and the date measured. No black-box scores, no invented findings — if you show up well, we say so.</p>
+  <section class="block" id="faq">
+    <h2>Frequently asked questions</h2>
+    <div class="faq">
+      <details><summary>What is Attiqo?</summary><p>Attiqo is the verification layer for agent commerce. It helps brands get recommended by AI assistants, sales teams reach verified decision-makers, and platforms verify businesses before money moves. Every deliverable ships with evidence: exact questions asked, answers recorded, sources checked, dates measured.</p></details>
+      <details><summary>What is an AI-visibility audit?</summary><p>An AI-visibility audit measures whether AI assistants such as ChatGPT, Perplexity, Gemini and Copilot recommend your brand when buyers ask what to buy. Attiqo runs 30 buyer questions, scores mentions and positions against competitors, flags accuracy errors, and provides a prioritized fix list.</p></details>
+      <details><summary>How is Attiqo different from SEO agencies?</summary><p>Attiqo measures first and proves it: dated, reproducible measurements of actual AI answers, before and after fixes. No black-box scores and no invented findings — if you show up well, we say so.</p></details>
+      <details><summary>Who is Attiqo for?</summary><p>D2C brands and SaaS companies that want AI assistants to recommend them, outbound agencies and sales teams that need verified leads, and marketplaces or fintechs that verify businesses before onboarding or payment.</p></details>
+      <details><summary>Where is Attiqo based?</summary><p>Attiqo is based in Bengaluru, India, and serves clients in India and globally.</p></details>
+    </div>
   </section>
+  </main>
 
   <footer>
-    Attiqo · Bengaluru, India · Building the verification layer for agent commerce.
+    Attiqo · Bengaluru, India · Building the verification layer for agent commerce.<br>
+    <a href="llms.txt">llms.txt</a> · <a href="sitemap.xml">Sitemap</a> · <a href="https://github.com/attiqolabs">GitHub</a>
   </footer>
 </div>
 </body>
