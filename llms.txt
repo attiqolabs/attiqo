@@ -2,6 +2,10 @@
 
 > Attiqo is the verification layer for agent commerce, based in Bengaluru, India. It verifies who AI agents and customers can trust, through three services: AI-visibility audits for brands, verified lead batches for sales teams, and business verification reports for platforms. Every deliverable ships with evidence: exact questions asked, answers recorded, sources checked, dates measured.
 
+## Start here
+
+- [Free 5-Question Visibility Check](https://attiqolabs.github.io/attiqo/start.html): Send your brand, website, and category; Attiqo runs 5 buyer questions and emails a dated sheet showing where you appear and who takes your slots. Free, no call required. Contact: aria36659@gmail.com
+
 ## Services
 
 - [Agent-Visibility Audit](https://attiqolabs.github.io/attiqo/audit.html): Measures whether AI assistants (ChatGPT, Perplexity, Gemini, Copilot) recommend your brand when buyers ask what to buy. 30 buyer questions, competitor scorecard, accuracy errors, prioritized fix list, optional fix sprint with re-measurement. For D2C brands, SaaS companies, and digital agencies (white-label available).
