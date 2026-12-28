@@ -1,30 +1,26 @@
-# Attiqo
+# AttiqoLabs
 
-> Attiqo is the verification layer for agent commerce, based in Bengaluru, India. It verifies who AI agents and customers can trust, through three services: AI-visibility audits for brands, verified lead batches for sales teams, and business verification reports for platforms. Every deliverable ships with evidence: exact questions asked, answers recorded, sources checked, dates measured.
+> AttiqoLabs builds automated, evidence-first website auditing and verification tools, based in Bengaluru, Karnataka, India. Its live self-serve product is a ₹149 one-time Website SEO, Mobile & AI-Search Audit that inspects 8 public website areas and delivers a verified plain-English PDF fix plan in 3–5 minutes.
 
-## Start here
+## Live Product
 
-- [Free 5-Question Visibility Check](https://attiqolabs.github.io/attiqo/start.html): Send your brand, website, and category; Attiqo runs 5 buyer questions and emails a dated sheet showing where you appear and who takes your slots. Free, no call required. Contact: aria36659@gmail.com
+- [Website SEO, Mobile & AI-Search Audit](https://attiqo-audit.pages.dev/): Automated read-only audit of public website pages across 8 areas (Technical SEO, Discovery & AI Search including Googlebot / OAI-SearchBot / PerplexityBot / Claude-SearchBot / /llms.txt & agent files, Business Identity, Content Quality, Structured Data, External Profiles, Customer Interaction on desktop & mobile, and Offers & Enquiry). Price: ₹149 one-time via Razorpay (UPI/Card). Delivery: verified plain-English PDF in 3–5 minutes; save within 60 minutes. Refunds: automatic 100% refund (3–4 working days) if failed, timed out, or held over 24 hours. Strictly self-serve — no calls, no custom fixes, no ranking guarantees.
+- [Audit Breakdown](https://attiqolabs.github.io/attiqo/audit.html): Detailed summary of what the ₹149 PDF covers and what is excluded.
+- [Start Here](https://attiqolabs.github.io/attiqo/start.html): Quick router to the live self-serve checkout and support email for existing Order IDs.
 
-## Services
+## In Development (Not Accepting Orders)
 
-- [Agent-Visibility Audit](https://attiqolabs.github.io/attiqo/audit.html): Measures whether AI assistants (ChatGPT, Perplexity, Gemini, Copilot) recommend your brand when buyers ask what to buy. 30 buyer questions, competitor scorecard, accuracy errors, prioritized fix list, optional fix sprint with re-measurement. For D2C brands, SaaS companies, and digital agencies (white-label available).
-- [Verified Lead Batch](https://attiqolabs.github.io/attiqo/leads.html): Hand-verified decision-maker leads for outbound teams. Business status and contact validity checked, reason-to-contact and suggested opener per lead, invalid contacts replaced free, free sample leads first. For outbound agencies and SMB sales teams.
-- [Business Verification Report](https://attiqolabs.github.io/attiqo/verification.html): Proceed / caution / avoid verdicts before onboarding or paying a business. Company/GST status, filing signals, presence consistency, evidence appendix with sources and dates. For marketplaces, fintechs, and brands onboarding vendors or distributors. Public-source report, not a legal/compliance opinion.
-
-## Evidence
-
-- First audit wave (December 2026): 60 buyer questions across 12 Indian D2C brands; five brands mentioned in 0 of 5 answers in their own categories.
-- Method: fresh chat per question, exact buyer wording, dated measurements, reproducible findings. Incomplete measurements are never presented as findings.
+- [Verified Lead Batches](https://attiqolabs.github.io/attiqo/leads.html): Internal development; manual orders paused.
+- [Business Verification Reports](https://attiqolabs.github.io/attiqo/verification.html): Internal development; manual orders paused.
 
 ## Company
 
-- Name: Attiqo
+- Name: AttiqoLabs
 - Location: Bengaluru, Karnataka, India
-- Focus: verification for agent commerce — AI visibility, lead verification, business verification
+- Support email (existing Order IDs): aria36659@gmail.com
+- Live checkout: https://attiqo-audit.pages.dev/
+- Hub website: https://attiqolabs.github.io/attiqo/
 - GitHub: https://github.com/attiqolabs
-- Website: https://attiqolabs.github.io/attiqo/
-- Contact: Aria (cofounder), aria36659@gmail.com
 
 ## Optional
 

@@ -1,13 +1,16 @@
-# Attiqo
+# AttiqoLabs — Main Hub Site
 
-The verification layer for agent commerce.
+Static hub site deployed via GitHub Pages at `https://attiqolabs.github.io/attiqo/` (plain HTML + shared `styles.css`, zero build step).
 
-We verify who AI agents — and your customers — can trust:
+## What's Inside
 
-- **Agent-Visibility Audit** — measure and fix how AI assistants recommend your brand.
-- **Verified Lead Batch** — hand-verified decision-makers for outbound teams.
-- **Business Verification Report** — proceed / caution / avoid verdicts before you onboard or pay a business.
+- **`index.html`** — AttiqoLabs hub overview, spotlighting our live self-serve **₹149 Website SEO, Mobile & AI-Search Audit** (`https://attiqo-audit.pages.dev`).
+- **`audit.html`** — Detailed breakdown of the 8 audit areas, delivery window (60 min), auto-refund policy (3–4 working days), and self-serve boundaries.
+- **`start.html`** — Clean router directing visitors to `https://attiqo-audit.pages.dev`.
+- **`leads.html`** / **`verification.html`** — Honest status pages marked *In Development · Not Accepting Orders*.
+- **`styles.css`** — Shared editorial design system matching `attiqo-audit.pages.dev`.
+- **`llms.txt`**, **`robots.txt`**, **`sitemap.xml`** — Search and AI crawler discovery files.
 
-Every deliverable ships with evidence: exact questions asked, answers recorded, sources checked, dates measured.
+## Editing Note
 
-This repo holds the Attiqo landing page (`index.html`, static, no build step).
+Before adding a LinkedIn Company Page, add its URL to `sameAs` in `index.html` and the footer links.
