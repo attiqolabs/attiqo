@@ -25,6 +25,7 @@
 - Live checkout: https://attiqo-audit.pages.dev/
 - Primary company website: https://attiqolabs.github.io/attiqo/
 - GitHub: https://github.com/attiqolabs
+- LinkedIn: https://www.linkedin.com/company/attiqolabs/
 
 ## Optional
 
