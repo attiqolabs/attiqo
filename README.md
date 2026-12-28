@@ -1,12 +1,18 @@
 # AttiqoLabs public hub
 
-Five static HTML pages and one shared stylesheet. The current GitHub Pages project is at `https://attiqolabs.github.io/attiqo/`. The revised hub points to the checkout and the fictional sample PDF served by the audit product. Publish the matching Pages release first.
+The primary company homepage is [attiqolabs.github.io/attiqo/](https://attiqolabs.github.io/attiqo/). Edit `index.html` and `styles.css` in this repository. The site is static and keeps the existing project subpath. The audit product hosts its own checkout and fictional sample PDF.
+
+## Add a product
+
+Copy a `product-line` article inside `#products`. Add the name, the job it helps with, its availability, an original icon and a working detail link. Keep the current audit checkout link in `.hero-actions` for the combined build. Confirm an offer is live before adding a purchase button. Update `llms.txt`, and add any new public HTML page to `sitemap.xml`. Use relative paths for this site’s pages and assets.
+
+The illustration switcher and mobile menu use inline JavaScript. With scripting off the homepage shows a static drawing and open navigation. Keep the `#coverage` section for the optional Cloudflare feedback tally.
 
 ## Combined site
 
 From `products/SEO-pipeline`, run `npm run build:site` followed by `npm run verify:site`. This packages an allowlist of hub assets into Pages under `/hub/`. The same origin serves checkout at `/#checkout`, status, policies, sample PDF and the optional aggregate feedback tally. The source here stays usable without a build. Do not copy any API credentials, customer records or private reports into this repository.
 
-Use the combined origin for new links once released. Prefer one indexed hub. Retire duplicate GitHub content with redirects or updated canonicals only after the combined release is verified. Keep the launch price, sample limit and delivery window aligned with the Worker.
+GitHub Pages is the primary company home. The Cloudflare copy is a separate release. Rebuilding or publishing this project does not update the copy. Keep the launch price, sample limit and delivery window aligned with the Worker.
 
 ## Crawler scope
 
