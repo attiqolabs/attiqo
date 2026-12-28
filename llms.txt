@@ -4,7 +4,9 @@
 
 ## Live Product
 
-- [Website SEO, Mobile & AI-Search Audit](https://attiqo-audit.pages.dev/): Automated read-only audit of public website pages across 8 areas (Technical SEO, Discovery & AI Search including Googlebot / OAI-SearchBot / PerplexityBot / Claude-SearchBot / /llms.txt & agent files, Business Identity, Content Quality, Structured Data, External Profiles, Customer Interaction on desktop & mobile, and Offers & Enquiry). Price: ₹149 one-time via Razorpay (UPI/Card). Delivery: verified plain-English PDF in 3–5 minutes; save within 60 minutes. Refunds: automatic 100% refund (3–4 working days) if failed, timed out, or held over 24 hours. Strictly self-serve — no calls, no custom fixes, no ranking guarantees.
+- [Fictional sample PDF](https://attiqo-audit.pages.dev/sample-report.pdf): The score range shows confirmed points and potential points from unavailable evidence. Optional file checks are separate from search access.
+
+- [Website SEO, Mobile & AI-Search Audit](https://attiqo-audit.pages.dev/): Automated read-only audit of up to 20 public URLs across 8 areas (Technical SEO, Discovery & AI Search including Googlebot / OAI-SearchBot / PerplexityBot / Claude-SearchBot / /llms.txt & agent files, Business Identity, Content Quality, Structured Data, External Profiles, Customer Interaction on desktop & mobile, and Offers & Enquiry). Price: ₹149 one-time via Razorpay (UPI/Card). Delivery: verified plain-English PDF in 3–5 minutes; save within 60 minutes. Refunds: automatic full refund request if failed, timed out, or held over 24 hours. Strictly self-serve — no calls, no custom fixes, no ranking guarantees.
 - [Audit Breakdown](https://attiqolabs.github.io/attiqo/audit.html): Detailed summary of what the ₹149 PDF covers and what is excluded.
 - [Start Here](https://attiqolabs.github.io/attiqo/start.html): Quick router to the live self-serve checkout and support email for existing Order IDs.
 
